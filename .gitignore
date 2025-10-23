@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.zip
+.terraform.lock.hcl
+
+# Keys and secrets
+*.pem
+terraform.tfvars
+
