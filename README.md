@@ -14,7 +14,7 @@ terraform plan
 terraform apply -var="key_name=[KEYNAME]"
 
 ##SSH In
-ssh -i ~/terraform-demo-key.pem ec2-user@<PUBLIC_IP>
+ssh -i ssh -i /path/to/your-key.pem ec2-user@<PUBLIC_IP>
 
 ##Cleanup
 terraform destroy
