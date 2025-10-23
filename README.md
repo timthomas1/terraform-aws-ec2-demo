@@ -11,7 +11,7 @@ This project uses **Terraform** to provision an **AWS EC2 instance** and securit
 ```bash
 terraform init
 terraform plan
-terraform apply -var="key_name=terraform-demo-key"
+terraform apply -var="key_name=[KEYNAME]"
 
 ##SSH In
 ssh -i ~/terraform-demo-key.pem ec2-user@<PUBLIC_IP>
